@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prova di selezione interna - Gara Nazionale di Informatica 2026</title>
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --paper: #fffdf8;
+      --ink: #1f2933;
+      --muted: #5b6670;
+      --line: #d9cdb6;
+      --accent: #a63d40;
+      --accent-2: #2d6a4f;
+      --code-bg: #f2ede4;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, #efe2c8 0, transparent 28%),
+        linear-gradient(180deg, #f6f1e7 0%, #ece4d6 100%);
+      line-height: 1.6;
+    }
+
+    .page {
+      max-width: 980px;
+      margin: 32px auto;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: 0 12px 36px rgba(58, 44, 24, 0.12);
+      padding: 40px 48px 56px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: 2.2rem;
+      line-height: 1.1;
+      color: #2b2b2b;
+    }
+
+    h2 {
+      margin: 34px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--line);
+      font-size: 1.3rem;
+      color: var(--accent-2);
+    }
+
+    h3 {
+      margin: 24px 0 10px;
+      font-size: 1.05rem;
+      color: #243b53;
+    }
+
+    p {
+      margin: 10px 0 0;
+    }
+
+    ul, ol {
+      margin: 10px 0 0 24px;
+      padding: 0;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 18px 0 8px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      background: #fcf8f1;
+      padding: 14px 16px;
+    }
+
+    .card strong {
+      display: block;
+      margin-bottom: 4px;
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      font-size: 0.92rem;
+      color: var(--accent);
+    }
+
+    .note {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-left: 4px solid var(--accent);
+      background: #faf3eb;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 14px 16px;
+      background: var(--code-bg);
+      border: 1px solid var(--line);
+      font-size: 0.95rem;
+      line-height: 1.45;
+    }
+
+    code {
+      font-family: Consolas, "Courier New", monospace;
+    }
+
+    .score {
+      margin-top: 18px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      background: #fbf7ef;
+    }
+
+    .score p {
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .page {
+        margin: 0;
+        max-width: none;
+        border: 0;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <p class="eyebrow">Selezione Interna</p>
+    <h1>Prova di selezione interna - Gara Nazionale di Informatica 2026</h1>
+
+    <section>
+      <h2>Dati generali</h2>
+      <div class="meta">
+        <div class="card">
+          <strong>Punteggio totale</strong>
+          <span>100 punti</span>
+        </div>
+        <div class="card">
+          <strong>Linguaggio</strong>
+          <span>Un linguaggio orientato agli oggetti studiato in classe e concordato dal docente, ad esempio Java o C++</span>
+        </div>
+        <div class="card">
+          <strong>Tipologia di applicazione</strong>
+          <span>Console, senza interfaccia grafica</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Indicazioni generali</h2>
+      <ol>
+        <li>Il candidato puo' formulare le ipotesi aggiuntive che ritiene necessarie, purche' siano esplicitate in modo chiaro e coerente.</li>
+        <li>Non e' richiesto UML. Il documento di progetto deve riportare solo le classi principali e le associazioni logiche tra le classi.</li>
+        <li>Per associazione logica si intende una relazione significativa tra due classi del problema. Per esempio, una classe puo' contenere oggetti di un'altra classe, usarli stabilmente oppure essere collegata a essi nello svolgimento di una funzionalita'. Non e' necessario usare simboli UML: e' sufficiente spiegare con chiarezza quali classi sono collegate e per quale motivo.</li>
+        <li>Non sono richiesti design pattern.</li>
+        <li>La gestione delle eccezioni non e' obbligatoria.</li>
+        <li>E' richiesta la serializzazione e deserializzazione dei dati degli oggetti su file di testo in formato JSON oppure CSV, a scelta del candidato.</li>
+        <li>Nella prova devono emergere l'uso e la comprensione delle seguenti strutture dati: liste, pile, code, alberi binari e BST.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Situazione di realta'</h2>
+      <p>Negli ultimi anni il tuo istituto ha investito nell'acquisto di numerosi kit didattici per le attivita' di laboratorio: schede programmabili, set di sensori, moduli di robotica, dispositivi per l'automazione e piccoli strumenti per esercitazioni interdisciplinari. Il materiale e' distribuito tra piu' laboratori e viene richiesto da diversi docenti durante la settimana per classi, esercitazioni, recuperi e progetti pomeridiani.</p>
+      <p>Finora la gestione dei kit e' avvenuta in modo artigianale: alcuni dati sono conservati in fogli elettronici, altre informazioni vengono annotate a mano, e spesso non e' semplice capire in tempi rapidi quali kit siano disponibili, quali siano gia' stati assegnati, quali debbano rientrare e quali invece siano momentaneamente fermi per manutenzione o verifica.</p>
+      <p>Il responsabile dei laboratori ti chiede di proporre una piccola applicazione orientata agli oggetti, utilizzabile da console (CLI), che permetta di partire da dati salvati in file di testo e di supportare la gestione operativa del centro prestiti interno. L'idea non e' realizzare un prodotto commerciale completo, ma costruire un prototipo ben progettato, comprensibile e facilmente estendibile.</p>
+      <p>Ogni kit e' identificato da un codice univoco ed e' associato almeno a una categoria, a una breve descrizione e a uno stato corrente. Le richieste dei docenti arrivano nel corso della giornata e riguardano classi diverse, categorie diverse e durate diverse. La durata della richiesta deve almeno essere memorizzata e gestita come dato del prestito; eventuali controlli temporali avanzati non sono obbligatori.</p>
+      <p>Quando piu' kit risultano compatibili e disponibili per una stessa richiesta, il sistema deve comunque comportarsi in modo coerente e prevedibile: il candidato puo' quindi adottare un criterio esplicito di scelta, ad esempio assegnare il primo kit per codice.</p>
+      <p>Puo' accadere che una richiesta non trovi alcun kit compatibile o disponibile. In questo caso e' sufficiente che il sistema la registri in modo chiaro, ad esempio archiviandola in una struttura separata; non e' obbligatorio riprocessarla automaticamente.</p>
+      <p>Alcune operazioni devono inoltre poter essere registrate e, se necessario, annullate. L'annullamento dell'ultima operazione puo' essere richiamato piu' volte, una per ogni operazione presente nello storico. Inoltre il responsabile desidera poter ritrovare rapidamente i kit in ordine di codice e ottenere a fine lavoro un salvataggio aggiornato dei dati.</p>
+      <p>Ti viene chiesto quindi di analizzare la situazione, definire un modello del problema e realizzare una soluzione essenziale ma coerente, facendo emergere le strutture dati e gli algoritmi che ritieni piu' adatti.</p>
+    </section>
+
+    <section>
+      <h2>Parte A - Analisi e progetto essenziale (20 punti)</h2>
+      <p>A partire dalla situazione descritta, il candidato elabori un breve documento di progetto nel quale esplicita le ipotesi aggiuntive che ritiene necessarie, individua le classi principali del sistema, descrive per ciascuna classe ruolo, dati essenziali e operazioni principali, chiarisce le associazioni logiche tra le classi e motiva sinteticamente le scelte relative alle strutture dati.</p>
+      <p>Il documento non deve trasformarsi in una trattazione teorica generale: deve essere mirato alla soluzione proposta.</p>
+    </section>
+
+    <section>
+      <h2>Parte B - Realizzazione del prototipo (55 punti)</h2>
+      <p>Il candidato realizzi un'applicazione console (CLI) orientata agli oggetti coerente con l'analisi svolta. L'applicazione dovra' partire da dati iniziali letti da file di testo in formato CSV oppure JSON, a scelta del candidato, e dovra' mostrare in modo chiaro la gestione del catalogo dei kit, delle richieste e delle principali operazioni sul sistema.</p>
+      <p>Nel lavoro dovranno emergere in modo riconoscibile l'uso di una lista per la gestione di un insieme dinamico di oggetti, cosi' da poter mantenere e aggiornare il catalogo dei kit anche quando il loro numero cambia nel tempo; l'uso di una coda per trattare richieste o operazioni secondo l'ordine di arrivo, in modo da simulare una gestione corretta e non arbitraria delle prenotazioni; l'uso di una pila per mantenere una cronologia utile all'annullamento dell'ultima operazione significativa, ad esempio quando una assegnazione o una restituzione e' stata registrata per errore; la costruzione e l'utilizzo di un BST per affrontare il problema della ricerca rapida di un kit a partire dal codice e della stampa dei kit in ordine.</p>
+      <p>Il candidato scelga in autonomia le funzionalita' da implementare in modo prioritario, purche' la soluzione consenta di comprendere chiaramente come il sistema gestisce i dati, come aggiorna lo stato degli oggetti e come salva il risultato finale su file. Per la valutazione della parte pratica dovranno comunque risultare visibili almeno: caricamento dei dati iniziali, gestione del catalogo, evasione di richieste, registrazione o gestione di richieste non evase, annullamento dell'ultima operazione, utilizzo del BST e salvataggio finale.</p>
+      <div class="note">
+        <p><strong>Funzionalita' concretamente richieste nel prototipo</strong></p>
+        <ul>
+          <li>Caricare i dati iniziali dei kit e delle richieste da file di testo, costruendo correttamente gli oggetti e le strutture dati necessarie per lavorare sul sistema.</li>
+          <li>Visualizzare il catalogo dei kit in modo leggibile, mostrando almeno le informazioni essenziali utili a capire quali risorse sono presenti e in quale stato si trovano.</li>
+          <li>Cercare uno o piu' kit in base a criteri coerenti con il modello proposto, ad esempio per codice, categoria o disponibilita', in modo da rendere effettivamente consultabile il catalogo.</li>
+          <li>Processare una richiesta in ordine di arrivo e, quando possibile, assegnare un kit compatibile, registrando il prestito e aggiornando in modo coerente lo stato del kit coinvolto.</li>
+          <li>Registrare in modo chiaro una richiesta non evasa quando non esiste un kit compatibile oppure quando nessun kit compatibile risulta disponibile in quel momento.</li>
+          <li>Registrare la restituzione di un kit, riportando il sistema in una situazione coerente con il rientro della risorsa nel catalogo.</li>
+          <li>Annullare l'ultima operazione significativa utilizzando lo storico, ripristinando in modo corretto lo stato precedente dei dati coinvolti.</li>
+          <li>Costruire e usare un BST per la ricerca per codice e per la stampa ordinata dei kit, mostrando che questa struttura e' stata davvero progettata e utilizzata.</li>
+          <li>Salvare a fine lavoro lo stato aggiornato del sistema su file, in modo che risultino persistenti almeno i dati principali modificati durante l'esecuzione.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <p><strong>Esempio chiarificatore sull'annullamento di operazioni</strong></p>
+        <p>Se una richiesta viene processata con successo e il kit <code>K03</code> passa da <code>DISPONIBILE</code> a <code>PRENOTATO</code>, con la conseguente registrazione del prestito, l'operazione di annullamento deve permettere di tornare alla situazione precedente in modo coerente, cioe' riportare <code>K03</code> allo stato <code>DISPONIBILE</code> ed eliminare o annullare la registrazione del prestito appena creato.</p>
+        <p>In modo analogo, se viene registrata la restituzione di un kit e il suo stato passa da <code>PRENOTATO</code> a <code>DISPONIBILE</code>, l'annullamento deve consentire di ripristinare lo stato precedente. Non e' richiesto un meccanismo generico per annullare qualunque azione del programma: e' sufficiente che il candidato progetti e realizzi in modo chiaro e coerente l'annullamento delle principali operazioni che modificano lo stato del sistema.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Parte C - Algoritmi e conoscenze teoriche (25 punti)</h2>
+
+      <h3>C1. Albero binario generico (6 punti)</h3>
+      <p>Si consideri un albero binario che rappresenta una possibile organizzazione gerarchica delle categorie dei kit. Una struttura di questo tipo puo' essere utile, ad esempio, per descrivere una classificazione progressiva del materiale di laboratorio, nella quale da una categoria generale si diramano sottocategorie sempre piu' specifiche. Salvo diversa scelta esplicitamente motivata dal candidato, si assuma che l'altezza dell'albero vuoto sia -1. Definita una struttura <code>NodoCategoria</code>, il candidato scriva nel linguaggio scelto oppure in pseudocodice chiaro un algoritmo per calcolare il numero delle foglie e l'altezza dell'albero.</p>
+
+      <h3>C2. BST (7 punti)</h3>
+      <p>Definita una struttura <code>NodoBST</code> ordinata per <code>codiceKit</code>, si immagini di voler mantenere una struttura che permetta di trovare velocemente un kit a partire dal suo codice e di elencare con facilita' i codici compresi in un certo intervallo. Il candidato scriva nel linguaggio scelto oppure in pseudocodice chiaro un algoritmo per inserire un nuovo elemento nel BST e per stampare in ordine crescente tutti i codici compresi in un intervallo assegnato.</p>
+
+      <h3>C3. Concorrenza - aspetti teorici (12 punti)</h3>
+      <p>Si immagini di voler estendere in futuro il sistema con piu' thread, ad esempio uno dedicato alla gestione delle richieste, uno alle restituzioni e uno al salvataggio periodico dei dati.</p>
+      <p>Senza scrivere codice eseguibile, il candidato illustri in modo chiaro la differenza tra processo e thread, quali risorse del sistema potrebbero diventare condivise, che cosa si intende per race condition in un contesto di questo tipo, perche' potrebbe rendersi necessaria la mutua esclusione e la differenza tra deadlock e starvation, con un esempio plausibile.</p>
+    </section>
+
+    <section>
+      <h2>Esempio minimo di dati iniziali</h2>
+      <p>Il candidato puo' usare, adattare o estendere un insieme di dati come il seguente.</p>
+
+      <h3>Esempio CSV</h3>
+      <pre><code>kits.csv
+codice,categoria,descrizione,stato
+K01,ARDUINO,Kit Arduino base,DISPONIBILE
+K02,SENSORI,Kit sensori ambientali,IN_MANUTENZIONE
+K03,ROBOTICA,Kit robotica mobile,DISPONIBILE
+
+richieste.csv
+id,docente,classe,categoria,data,durataOre
+R01,Rossi,4AI,ARDUINO,2026-05-04,3
+R02,Bianchi,3BI,SENSORI,2026-05-04,2
+R03,Verdi,5CI,ROBOTICA,2026-05-05,4</code></pre>
+
+      <h3>Esempio JSON</h3>
+      <pre><code>{
+  "kits": [
+    {
+      "codice": "K01",
+      "categoria": "ARDUINO",
+      "descrizione": "Kit Arduino base",
+      "stato": "DISPONIBILE"
+    },
+    {
+      "codice": "K02",
+      "categoria": "SENSORI",
+      "descrizione": "Kit sensori ambientali",
+      "stato": "IN_MANUTENZIONE"
+    },
+    {
+      "codice": "K03",
+      "categoria": "ROBOTICA",
+      "descrizione": "Kit robotica mobile",
+      "stato": "DISPONIBILE"
+    }
+  ],
+  "richieste": [
+    {
+      "id": "R01",
+      "docente": "Rossi",
+      "classe": "4AI",
+      "categoria": "ARDUINO",
+      "data": "2026-05-04",
+      "durataOre": 3
+    },
+    {
+      "id": "R02",
+      "docente": "Bianchi",
+      "classe": "3BI",
+      "categoria": "SENSORI",
+      "data": "2026-05-04",
+      "durataOre": 2
+    },
+    {
+      "id": "R03",
+      "docente": "Verdi",
+      "classe": "5CI",
+      "categoria": "ROBOTICA",
+      "data": "2026-05-05",
+      "durataOre": 4
+    }
+  ]
+}</code></pre>
+      <p>E' possibile anche mantenere due file separati per formato, ad esempio <code>kits.json</code> e <code>richieste.json</code>, oppure <code>kits.csv</code> e <code>richieste.csv</code>, purche' la scelta sia coerente e chiaramente documentata.</p>
+    </section>
+
+    <section>
+      <h2>Criteri sintetici di valutazione</h2>
+      <ul>
+        <li>Qualita' dell'analisi del problema e coerenza delle ipotesi</li>
+        <li>Chiarezza del progetto e del codice</li>
+        <li>Uso appropriato delle strutture dati richieste</li>
+        <li>Corretta gestione di file JSON e CSV</li>
+        <li>Correttezza degli algoritmi su albero binario e BST</li>
+        <li>Qualita' del ragionamento teorico sulla concorrenza</li>
+      </ul>
+    </section>
+
+    <section class="score">
+      <h2>Distribuzione del punteggio</h2>
+      <p>Parte A: 20 punti</p>
+      <p>Parte B: 55 punti</p>
+      <p>Parte C: 25 punti</p>
+      <p><strong>Totale: 100 punti</strong></p>
+    </section>
+  </main>
+</body>
+</html>

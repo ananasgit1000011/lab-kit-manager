@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Griglia di valutazione analitica - GNI 2026</title>
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --paper: #fffdf8;
+      --ink: #1f2933;
+      --muted: #5b6670;
+      --line: #d9cdb6;
+      --accent: #a63d40;
+      --accent-2: #2d6a4f;
+      --soft: #fcf8f1;
+      --soft-2: #f7f0e6;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, #efe2c8 0, transparent 28%),
+        linear-gradient(180deg, #f6f1e7 0%, #ece4d6 100%);
+      line-height: 1.55;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 28px auto;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: 0 12px 36px rgba(58, 44, 24, 0.12);
+      padding: 40px 48px 56px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: 2.1rem;
+      line-height: 1.1;
+      color: #2b2b2b;
+    }
+
+    h2 {
+      margin: 34px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--line);
+      font-size: 1.3rem;
+      color: var(--accent-2);
+    }
+
+    h3 {
+      margin: 26px 0 12px;
+      font-size: 1.08rem;
+      color: #243b53;
+    }
+
+    p {
+      margin: 10px 0 0;
+    }
+
+    ul, ol {
+      margin: 10px 0 0 24px;
+      padding: 0;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    .intro, .note, .band-box {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      background: var(--soft);
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 18px 0 8px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      background: var(--soft);
+      padding: 14px 16px;
+    }
+
+    .card strong {
+      display: block;
+      margin-bottom: 4px;
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      font-size: 0.92rem;
+      color: var(--accent);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      font-size: 0.98rem;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--soft-2);
+      color: #243b53;
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      font-weight: 700;
+    }
+
+    .subtle {
+      color: var(--muted);
+    }
+
+    .score {
+      white-space: nowrap;
+      font-weight: 700;
+      color: var(--accent);
+      width: 110px;
+    }
+
+    .section-total {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-left: 4px solid var(--accent);
+      background: #faf3eb;
+      font-weight: 700;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .page {
+        margin: 0;
+        max-width: none;
+        border: 0;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <p class="eyebrow">Trasparenza Valutativa</p>
+    <h1>Griglia di valutazione analitica</h1>
+    <p class="subtle">Prova di selezione interna - Gara Nazionale di Informatica 2026</p>
+
+    <section>
+      <div class="intro">
+        Questa griglia descrive come verra' valutata la prova. Lo scopo e' rendere trasparenti i criteri di correzione, chiarire che cosa viene considerato essenziale e mostrare come i diversi aspetti della prova concorrono al punteggio finale.
+      </div>
+      <div class="meta">
+        <div class="card">
+          <strong>Parte A</strong>
+          <span>Analisi e progetto essenziale: 20 punti</span>
+        </div>
+        <div class="card">
+          <strong>Parte B</strong>
+          <span>Realizzazione del prototipo: 55 punti</span>
+        </div>
+        <div class="card">
+          <strong>Parte C</strong>
+          <span>Algoritmi e teoria: 25 punti</span>
+        </div>
+        <div class="card">
+          <strong>Totale</strong>
+          <span>100 punti</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Principi generali</h2>
+      <ol>
+        <li>Soluzioni tecnicamente diverse ma coerenti con la traccia sono considerate valide.</li>
+        <li>La scelta tra CSV e JSON non comporta differenze di punteggio.</li>
+        <li>Per liste, code e pile e' ammesso l'uso di strutture standard del linguaggio, purche' il loro impiego sia corretto e riconoscibile.</li>
+        <li>Per albero binario e BST si richiede una struttura effettiva, non una semplice simulazione con liste o array ordinati.</li>
+        <li>La gestione delle eccezioni non e' obbligatoria.</li>
+        <li>Una convenzione diversa sull'altezza dell'albero vuoto e' accettabile se viene esplicitata ed e' applicata in modo coerente.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Parte A - Analisi e progetto essenziale</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Punteggio</th>
+            <th>Descrittori</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Comprensione del problema e ipotesi aggiuntive</td>
+            <td class="score">4</td>
+            <td>Valuta se il contesto e' compreso correttamente e se le ipotesi formulate sono utili, realistiche e coerenti.</td>
+          </tr>
+          <tr>
+            <td>Individuazione delle classi principali</td>
+            <td class="score">6</td>
+            <td>Valuta se le classi sono pertinenti al dominio, ben scelte e sufficientemente complete.</td>
+          </tr>
+          <tr>
+            <td>Ruoli, attributi e operazioni essenziali</td>
+            <td class="score">4</td>
+            <td>Valuta se per le classi principali sono chiari ruolo, dati fondamentali e operazioni significative.</td>
+          </tr>
+          <tr>
+            <td>Associazioni logiche tra le classi</td>
+            <td class="score">4</td>
+            <td>Valuta se le relazioni tra classi sono corrette e spiegate in modo comprensibile.</td>
+          </tr>
+          <tr>
+            <td>Motivazione delle strutture dati</td>
+            <td class="score">2</td>
+            <td>Valuta se le strutture dati sono scelte e motivate in rapporto ai problemi da risolvere.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="section-total">Totale Parte A: 20 punti</div>
+    </section>
+
+    <section>
+      <h2>Parte B - Realizzazione del prototipo</h2>
+      <div class="note">
+        Per ottenere una valutazione pienamente sufficiente nella parte pratica devono risultare riconoscibili almeno: caricamento dei dati iniziali, gestione del catalogo, evasione delle richieste, gestione delle richieste non evase, annullamento dell'ultima operazione, utilizzo del BST e salvataggio finale.
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Punteggio</th>
+            <th>Che cosa viene osservato</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Modellazione delle classi e coerenza OOP</td>
+            <td class="score">7</td>
+            <td>Distribuzione delle responsabilita', chiarezza della struttura a oggetti, leggibilita' generale.</td>
+          </tr>
+          <tr>
+            <td>Caricamento dei dati iniziali da file</td>
+            <td class="score">6</td>
+            <td>Corretta lettura dei dati e costruzione coerente degli oggetti del dominio.</td>
+          </tr>
+          <tr>
+            <td>Visualizzazione e gestione del catalogo dei kit</td>
+            <td class="score">8</td>
+            <td>Aggiunta, visualizzazione, ricerca di uno o piu' kit secondo criteri coerenti e aggiornamento del catalogo in modo corretto.</td>
+          </tr>
+          <tr>
+            <td>Uso corretto della lista</td>
+            <td class="score">4</td>
+            <td>Impiego reale della lista come struttura dinamica per il catalogo o per insiemi equivalenti di oggetti.</td>
+          </tr>
+          <tr>
+            <td>Processamento delle richieste con coda ed evasione</td>
+            <td class="score">10</td>
+            <td>Ordine di arrivo rispettato, scelta del kit compatibile, aggiornamento dello stato e registrazione del prestito.</td>
+          </tr>
+          <tr>
+            <td>Registrazione delle richieste non evase</td>
+            <td class="score">3</td>
+            <td>Registrazione chiara delle richieste non soddisfatte o scelta alternativa ben motivata e coerente.</td>
+          </tr>
+          <tr>
+            <td>Uso della pila, storico e annullamento dell'ultima operazione</td>
+            <td class="score">8</td>
+            <td>Logica LIFO, ripristino dello stato precedente, coerenza con prestiti e dati collegati.</td>
+          </tr>
+          <tr>
+            <td>BST per ricerca per codice e stampa ordinata</td>
+            <td class="score">8</td>
+            <td>Presenza di un vero nodo BST, inserimento coerente, ricerca per codice e visita in-order.</td>
+          </tr>
+          <tr>
+            <td>Salvataggio finale dello stato aggiornato del sistema</td>
+            <td class="score">5</td>
+            <td>Scrittura coerente dei risultati finali nel formato scelto.</td>
+          </tr>
+          <tr>
+            <td>Correttezza complessiva, chiarezza e documentazione minima</td>
+            <td class="score">4</td>
+            <td>Leggibilita', nomi sensati, ordine del codice e controllo del flusso.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="section-total">Totale Parte B: 55 punti</div>
+    </section>
+
+    <section>
+      <h2>Parte C - Algoritmi e conoscenze teoriche</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Punteggio</th>
+            <th>Che cosa viene osservato</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>C1a. Conteggio delle foglie</td>
+            <td class="score">3</td>
+            <td>Correttezza dell'algoritmo e chiarezza della formulazione.</td>
+          </tr>
+          <tr>
+            <td>C1b. Altezza dell'albero</td>
+            <td class="score">3</td>
+            <td>Correttezza dell'algoritmo e coerenza con la convenzione adottata.</td>
+          </tr>
+          <tr>
+            <td>C2a. Inserimento in BST</td>
+            <td class="score">3</td>
+            <td>Rispetto dell'ordinamento e correttezza dell'inserimento.</td>
+          </tr>
+          <tr>
+            <td>C2b. Stampa in intervallo ordinato</td>
+            <td class="score">4</td>
+            <td>Capacita' di sfruttare il BST per stampare correttamente solo i codici nell'intervallo richiesto.</td>
+          </tr>
+          <tr>
+            <td>C3a. Differenza tra processo e thread</td>
+            <td class="score">2</td>
+            <td>Distinzione corretta e chiara tra i due concetti.</td>
+          </tr>
+          <tr>
+            <td>C3b. Individuazione delle risorse condivise</td>
+            <td class="score">2</td>
+            <td>Capacita' di riconoscere i dati del sistema che diventerebbero condivisi.</td>
+          </tr>
+          <tr>
+            <td>C3c. Race condition con esempio pertinente</td>
+            <td class="score">3</td>
+            <td>Definizione corretta e applicazione al contesto della prova, con esempio effettivamente pertinente.</td>
+          </tr>
+          <tr>
+            <td>C3d. Mutua esclusione</td>
+            <td class="score">2</td>
+            <td>Spiegazione del perche' serve e dove risulterebbe necessaria.</td>
+          </tr>
+          <tr>
+            <td>C3e. Deadlock e starvation</td>
+            <td class="score">3</td>
+            <td>Distinzione corretta e uso di un esempio plausibile, con buona consapevolezza delle differenze tra i due fenomeni.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="section-total">Totale Parte C: 25 punti</div>
+    </section>
+
+    <section>
+      <h2>Fasce orientative</h2>
+      <div class="band-box">
+        <ul>
+          <li><strong>90-100</strong>: prova eccellente, completa e molto solida</li>
+          <li><strong>75-89</strong>: prova buona, con lacune limitate</li>
+          <li><strong>60-74</strong>: prova sufficiente o piu' che sufficiente, ma con incompletezze evidenti</li>
+          <li><strong>40-59</strong>: prova fragile, con competenze solo parzialmente dimostrate</li>
+          <li><strong>0-39</strong>: prova gravemente insufficiente</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

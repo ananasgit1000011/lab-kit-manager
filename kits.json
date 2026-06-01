@@ -1,0 +1,22 @@
+{
+  "kits": [
+    {
+      "codice": "K01",
+      "categoria": "ARDUINO",
+      "descrizione": "Kit Arduino base",
+      "stato": "DISPONIBILE"
+    },
+    {
+      "codice": "K02",
+      "categoria": "SENSORI",
+      "descrizione": "Kit sensori ambientali",
+      "stato": "NON_DISPONIBILE"
+    },
+    {
+      "codice": "K03",
+      "categoria": "ROBOTICA",
+      "descrizione": "Kit robotica mobile",
+      "stato": "DISPONIBILE"
+    }
+  ]
+}
